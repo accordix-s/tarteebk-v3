@@ -5,7 +5,7 @@ export default function Settings(){
  const {language}=useTranslation(); const ar=language==='ar';
  return <Shell active="settings" title={ar?"الإعدادات":"Settings"} sub={ar?"ترتيبك — التحويلات البنكية":"Tarteebk Bank Transfers"}>
 <div className="card" style={{marginTop:22,padding:24,maxWidth:640}}>
- <img src="/Logo.jpg" alt="Tarteebk" style={{height:120,width:"100%",objectFit:"contain"}}/>
+ <img src="/logo.png" alt="Tarteebk" style={{height:120,width:"100%",objectFit:"contain"}}/>
  <div style={{display:"flex",flexDirection:"column",gap:15,marginTop:16}}>
   <div><label>{ar?"اسم الشركة":"Company"}</label><input className="input" style={{marginTop:8}} defaultValue="شركة الأمل للتجارة"/></div>
   <div><label>{ar?"البريد الإلكتروني":"Email"}</label><input className="input" style={{marginTop:8}} defaultValue="name@company.com"/></div>

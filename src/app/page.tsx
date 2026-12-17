@@ -7,7 +7,7 @@ export default function Home(){
  return <main dir={isRTL?"rtl":"ltr"} style={{minHeight:"100vh",background:"radial-gradient(1000px 550px at 85% -10%,#99F6E4,transparent),radial-gradient(800px 500px at -10% 100%,#FDE68A,transparent),linear-gradient(180deg,#F8FCFD,#EEF6F9)"}}>
  <header style={{position:"sticky",top:0,zIndex:50,background:"rgba(255,255,255,.88)",backdropFilter:"blur(14px)",borderBottom:"1px solid #E2EAF2"}}>
   <div style={{maxWidth:1220,margin:"0 auto",padding:"10px 20px",display:"flex",justifyContent:"space-between",alignItems:"center"}}>
-   <div style={{display:"flex",alignItems:"center",gap:12}}><img src="/Logo.jpg" alt="Tarteebk ترتيبك" className="logo-img" style={{height:64,width:64,padding:4}}/><div><div style={{fontSize:22,fontWeight:900}}>Tarteebk <span style={{color:"#0E9A9A"}}>ترتيبك</span></div><div style={{fontSize:12,color:"#64748B"}}>{ar?"التحويلات البنكية":"Bank Transfers"}</div></div></div>
+   <div style={{display:"flex",alignItems:"center",gap:12}}><img src="/logo.png" alt="Tarteebk ترتيبك" className="logo-img" style={{height:64,width:64,padding:4}}/><div><div style={{fontSize:22,fontWeight:900}}>Tarteebk <span style={{color:"#0E9A9A"}}>ترتيبك</span></div><div style={{fontSize:12,color:"#64748B"}}>{ar?"التحويلات البنكية":"Bank Transfers"}</div></div></div>
    <div style={{display:"flex",gap:10}}><button onClick={toggleLanguage} className="btn-ghost">{ar?"English":"عربي"}</button><Link href="/register" className="btn-gold">{ar?"ابدأ مجاناً":"Start Free"}</Link></div>
   </div></header>
  <section className="hero" style={{maxWidth:1220,margin:"0 auto",padding:"42px 20px 56px",display:"grid",gridTemplateColumns:"1.12fr .88fr",gap:34,alignItems:"start"}}>
@@ -28,7 +28,7 @@ export default function Home(){
    <div style={{display:"flex",gap:10,marginTop:20,flexWrap:"wrap"}}><Link href="/dashboard" className="btn-teal">🚀 {ar?"شوف الداشبورد":"See Dashboard"}</Link><Link href="/register" className="btn-gold">✨ {ar?"اعمل حساب شركة":"Create Company"}</Link></div>
   </div>
   <div className="card" style={{padding:28,position:"sticky",top:96,background:"rgba(255,255,255,.94)"}}>
-   <img src="/Logo.jpg" alt="Tarteebk ترتيبك" style={{height:132,width:"100%",objectFit:"contain"}}/>
+   <img src="/logo.png" alt="Tarteebk ترتيبك" style={{height:132,width:"100%",objectFit:"contain"}}/>
    <h2 style={{fontSize:25,textAlign:"center"}}>{ar?"تسجيل الدخول":"Welcome Back"}</h2>
    <p style={{textAlign:"center",fontSize:14}}>{ar?"ادخل حساب شركتك لمتابعة التحويلات":"Sign in to track transfers"}</p>
    <form style={{marginTop:20,display:"flex",flexDirection:"column",gap:15}} onSubmit={e=>e.preventDefault()}>
